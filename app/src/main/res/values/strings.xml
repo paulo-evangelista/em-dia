@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Em dia</string>
+    <string name="description">Deslize para cima ou para baixo para trocar de cartão. Toque no ✓ para concluir.</string>
+    <style name="Theme.EmDia" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F8F8F5</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#3546CC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowSplashScreenBackground">#F8F8F5</item>
+    </style>
+    <string name="sample_0">Regar as plantas</string>
+    <string name="sample_1">Enviar a proposta</string>
+    <string name="sample_2">Comprar café</string>
+    <string name="sample_icon">🌱</string>
+    <string name="yesterday">Ontem</string>
+    <string name="sample_count">1 de 3</string>
+    <string name="done">Concluir tarefa</string>
+</resources>

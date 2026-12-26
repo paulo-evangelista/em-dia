@@ -1,0 +1,35 @@
+<!-- StackView measures its children with AT_MOST. Large minima let each card fill that bound. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/card" android:minWidth="1200dp" android:minHeight="1200dp"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/paper"
+    android:paddingStart="19dp" android:paddingEnd="12dp" android:paddingTop="7dp" android:paddingBottom="14dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:id="@+id/emoji" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:textSize="30dp" android:text="@string/sample_icon"
+            android:includeFontPadding="false" android:importantForAccessibility="no"/>
+        <ImageView android:id="@+id/circle" android:layout_width="48dp" android:layout_height="48dp"
+            android:padding="6dp" android:src="@drawable/check" android:contentDescription="@string/done"/>
+    </LinearLayout>
+    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:gravity="center_vertical"
+        android:paddingStart="0dp" android:paddingEnd="6dp"
+        android:includeFontPadding="false" android:maxLines="3" android:ellipsize="end"
+        android:fontFamily="sans-serif-medium" android:letterSpacing="-0.025"
+        android:textColor="#1D2032" android:textSize="22sp" android:text="@string/sample_0"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="13sp"
+        android:autoSizeMaxTextSize="23sp" android:autoSizeStepGranularity="1sp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="4dp">
+        <TextView android:id="@+id/due" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:paddingHorizontal="10dp" android:paddingVertical="4dp" android:maxLines="1"
+            android:fontFamily="sans-serif-medium" android:includeFontPadding="false"
+            android:background="@drawable/late" android:textColor="#B22532" android:text="@string/yesterday"
+            android:textSize="13sp"/>
+        <TextView android:id="@+id/count" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:gravity="end" android:layout_marginEnd="8dp"
+            android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:textSize="13sp"
+            android:maxLines="1" android:textColor="#66697B" android:text="@string/sample_count"/>
+    </LinearLayout>
+</LinearLayout>

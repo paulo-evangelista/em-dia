@@ -1,0 +1,7 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <StackView android:id="@+id/tasks"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:animateFirstView="false" android:loopViews="true"
+        android:background="@android:color/transparent"/>
+</FrameLayout>

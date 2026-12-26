@@ -1,0 +1,15 @@
+.DS_Store
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+*.log
+*.hprof
+captures/
+client_secret*.json
+google-services.json
+outputs/
